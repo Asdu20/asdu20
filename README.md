@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mohd Asdaf Ansari 👋
 
-<!--
-**Asdu20/asdu20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA (AI & ML) Student at Galgotias University
 
-Here are some ideas to get you started:
+💻 Currently Learning:
+- Java
+- Data Structures & Algorithms (DSA)
+- Backend Development
+- Android Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projects:
+- QR Code Generator
+- Student Performance Prediction
+- House Price Prediction Web App
+- House Price Prediction APK
+
+📫 Contact:
+- Email: asdafansari360@gmail.com
+- LinkedIn: www.linkedin.com/in/mohdasdafansari
+
+🎯 Goal:
+Become a Software Developer and build impactful real-world applications.
